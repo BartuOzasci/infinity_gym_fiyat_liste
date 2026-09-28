@@ -1,0 +1,28 @@
+/*
+ * Marka tokenları — infinity_gym_website/css/style.css içindeki :root
+ * değişkenlerinden alınmıştır. Tailwind bu tokenlardan sınıf üretir:
+ * --color-brand → bg-brand, text-brand, border-brand/40 ...
+ */
+@theme {
+  --color-brand: #6ab63a; /* Logodaki yeşil */
+  --color-brand-bright: #8fd14f; /* Koyu zeminde vurgu / hover */
+  --color-brand-ink: #3d7a1c; /* Açık zeminde yeşil yazı */
+  --color-ink: #0c0d0c; /* En koyu zemin */
+  --color-ink-2: #121412;
+  --color-ink-3: #1a1d1a; /* Koyu zemindeki kartlar */
+  --color-snow: #f3f5f2; /* Koyu zeminde metin */
+  --color-fog: rgb(243 245 242 / 0.66); /* Koyu zeminde ikincil metin */
+  --color-line: rgb(255 255 255 / 0.09); /* Koyu zeminde çizgi */
+  --color-paper: #f4f5f2;
+  --color-alert: #e0634f; /* Sitedeki "kapalı" rengi */
+
+  --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Oswald Variable', 'Oswald', 'Arial Narrow', sans-serif;
+
+  --radius-brand: 16px;
+  --radius-brand-sm: 10px;
+
+  --ease-brand: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --shadow-glow: 0 0 0 1px rgb(106 182 58 / 0.35), 0 18px 50px -18px rgb(106 182 58 / 0.55);
+}
