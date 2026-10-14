@@ -7,7 +7,7 @@ import { Icon } from '../components/icon.js';
 import { PackageHero } from '../components/package-hero.js';
 import { Steps } from '../components/steps.js';
 import { findPackage, findPlan } from '../services/catalog.js';
-import { createQuote, parseRate, perMonth } from '../services/pricing.js';
+import { DISCOUNT_RATES, createQuote, parseRate, perMonth } from '../services/pricing.js';
 import { quoteToText } from '../services/quote-text.js';
 import { copyText } from '../utils/clipboard.js';
 import { formatMonths, formatPrice } from '../utils/format.js';
@@ -84,7 +84,7 @@ export const DiscountsView = {
         <div data-slot="ladder">${ladder}</div>
       </section>
 
-      <p class="mt-6 text-center text-xs text-fog" ${rise(12)}>
+      <p class="mt-6 text-center text-xs text-fog" ${rise(5 + DISCOUNT_RATES.length)}>
         Tüm paketleri tek ekranda görmek için
         <a href="${href(paths.table(ctx.rate))}" class="font-medium text-brand-bright underline-offset-4 hover:underline">fiyat tablosuna</a>
         göz at.
