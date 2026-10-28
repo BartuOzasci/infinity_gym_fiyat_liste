@@ -1,6 +1,6 @@
 # Infinity Gym · Fiyat Rehberi
 
-Infinity Gym üyelik paketlerinin **indirimli fiyatlarını** (%10 – %60) saniyeler içinde gösteren,
+Infinity Gym üyelik paketlerinin **indirimli fiyatlarını** (%10 – %70) saniyeler içinde gösteren,
 telefona kurulabilen (PWA) ve internetsiz de çalışan bir web uygulaması.
 
 Fiyatlar salonun **"Üyelik Paketleri"** kartından ([fiyat.jpeg](fiyat.jpeg)) aktarılmıştır.
@@ -14,7 +14,7 @@ reposundan alınmıştır (o repoda hiçbir değişiklik yapılmamıştır).
 | | |
 | --- | --- |
 | **3 adımlı akış** | Paket → Süre → İndirim oranı. Her adım kendi adresine sahiptir, geri tuşu çalışır. |
-| **İndirim merdiveni** | Seçilen süre için %10, %15, %20, %25, %30, %35, %40, %45, %50, %55, %60 fiyatları alt alta. Bir orana dokununca aylık tutar, kazanç, hizmet bedeli ve toplam açılır. |
+| **İndirim merdiveni** | Seçilen süre için %10, %15, %20, %25, %30, %35, %40, %45, %50, %55, %60, %65, %70 fiyatları alt alta. Bir orana dokununca aylık tutar, kazanç, hizmet bedeli ve toplam açılır. |
 | **Teklifi kopyala** | Seçili teklifi WhatsApp'a yapıştırılabilecek metin olarak panoya kopyalar. |
 | **Fiyat tablosu** | Tüm paketler × tüm süreler tek tabloda; oran seçince tablo anında güncellenir. Telefonda (768 px altı) paket adı fiyatların üstüne geçer ve 5 süre ekrana sığar, yatay kaydırma olmaz; süre başlığı kaydırırken üstte sabit kalır. |
 | **Giriş animasyonu** | "Başla"ya basınca logo döner, yeşil bir daire ekranı kaplar ve uygulama ortadan açılarak belirir (≈ 1 sn). Oturum başına bir kez gösterilir. |
@@ -190,7 +190,7 @@ Aynı dosyada `PACKAGES` listesine yeni bir nesne ekleyin. Kullanılabilir alanl
 [`src/config/app.config.js`](src/config/app.config.js):
 
 ```js
-discountRates: [10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60],
+discountRates: [10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70],
 serviceFee: 1000,
 ```
 
